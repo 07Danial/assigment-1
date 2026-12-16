@@ -1,0 +1,8 @@
+# Ignore common editor and assembler outputs
+*.o
+*.obj
+*.exe
+*.out
+*.sasm
+.vscode/
+.idea/
