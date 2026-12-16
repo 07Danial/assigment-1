@@ -106,17 +106,6 @@ This assignment helped me connect integer representations to the bytes and regis
 
 In a high-level language, an expression such as `125 / 8` hides most of the work. In assembly, I had to choose operand sizes, move values explicitly, use the required arithmetic instruction, and store the quotient and remainder separately. This made register and memory behavior more visible, while also requiring more care with signed values, zero extension, and instruction-specific register conventions.
 
-## Verification checklist
-
-- [x] Assemble and execute in SASM with the specified NASM x86-64 configuration.
-- [x] Verify the loaded registers and the six saved copies.
-- [x] Verify all arithmetic results, including RDX remainder after division.
-- [x] Confirm `signed_result` is `0xFFFFFFFFFFFFFFE3` (signed -29).
-- [x] Add SASM screenshots showing the calculation results, loaded copies, and qword byte order; link them in this README.
-- [ ] Push the project to a GitHub repository and submit its URL through Moodle.
-
-
-
 ## G. GitHub Workflow
 
 The project directory follows the required layout. The supplied archive contains the source, report, and screenshots, but does not include Git history and has not been published to GitHub.
@@ -129,17 +118,4 @@ assignment1-numeric-inspector/
 └── .gitignore
 ```
 
-The assignment gives the following example commit sequence for documenting development in Git history:
-
-```text
-init: create assembly project structure
-feat(data): declare variables and constants
-feat(transfer): implement register and memory operations
-feat(arithmetic): implement basic arithmetic operations
-test: verify register and memory values
-docs: complete README report and add screenshots
-release: submit assignment 1
-```
-
-Remaining submission steps: create or choose a GitHub repository under your account, commit and push the project, make the repository accessible to the instructor, and submit the repository URL through Moodle. The commit examples above are suggestions; they do not represent commits already present in this archive.
 
