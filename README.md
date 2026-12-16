@@ -106,4 +106,5 @@ This assignment helped me connect integer representations to the bytes and regis
 
 In a high-level language, an expression such as `125 / 8` hides most of the work. In assembly, I had to choose operand sizes, move values explicitly, use the required arithmetic instruction, and store the quotient and remainder separately. This made register and memory behavior more visible, while also requiring more care with signed values, zero extension, and instruction-specific register conventions.
 
+One part that required careful attention was unsigned division. The DIV instruction uses RDX:RAX as the dividend, so I had to clear RDX before dividing 125 by 8. The quotient is placed in RAX and the remainder in RDX. Checking these registers in SASM helped me understand how an instruction’s register rules affect its result.
 
