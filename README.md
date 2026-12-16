@@ -106,16 +106,4 @@ This assignment helped me connect integer representations to the bytes and regis
 
 In a high-level language, an expression such as `125 / 8` hides most of the work. In assembly, I had to choose operand sizes, move values explicitly, use the required arithmetic instruction, and store the quotient and remainder separately. This made register and memory behavior more visible, while also requiring more care with signed values, zero extension, and instruction-specific register conventions.
 
-## G. GitHub Workflow
-
-The project directory follows the required layout. The supplied archive contains the source, report, and screenshots, but does not include Git history and has not been published to GitHub.
-
-```text
-assignment1-numeric-inspector/
-├── src/numeric_inspector.asm
-├── docs/screenshots/
-├── README.md
-└── .gitignore
-```
-
 
